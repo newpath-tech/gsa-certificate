@@ -1,6 +1,6 @@
 # 🏆 GSA-Cert Portal
 
-**[🚀 Try the Live Website Here!]([https://newpath-tech.github.io/gsa-certificate/])**
+**[🚀 Try the Live Website Here!](https://newpath-tech.github.io/gsa-certificate/)**
 
 Say goodbye to manual editing hours. The **GSA-Cert Portal** is a lightning-fast, static web application built to generate aesthetic certificates for Google Student Ambassador Program participants and winners in literally seconds. 
 
