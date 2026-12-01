@@ -43,7 +43,4 @@ No backend required—everything is processed safely on the client-side using Ja
 
 ## 👨‍💻 Author
 
-Built different with ❤️ by **Gyanesh Maurya**. 
-- [LinkedIn](https://www.linkedin.com/in/gyanesh-maurya/)
-- [Instagram](https://www.instagram.com/the.gyanesh/)
-- [GitHub](https://github.com/gyanesh-maurya/)
+Built different with ❤️ by **Gokul S**.
