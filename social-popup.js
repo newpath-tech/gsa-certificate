@@ -90,7 +90,7 @@
         const progressBar = overlay.querySelector('.social-popup-progress-bar');
 
         let remaining = DURATION_SECONDS;
-        let closed = false;
+        let closed = true;
 
         // Trigger CSS progress bar transition smoothly on next frame
         requestAnimationFrame(() => {
