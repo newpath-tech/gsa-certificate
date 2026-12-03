@@ -46,7 +46,7 @@
 
         overlay.innerHTML = `
             <div class="modal-content social-popup-card">
-                <button type="button" class="social-popup-close" aria-label="Close popup (available after 10s)" title="Closes automatically in 10s" disabled>&times;</button>
+                <button type="button" class="social-popup-close" aria-label="Close popup" title="Close">&times;</button>
                 <div class="social-popup-badge">Stay Connected ✨</div>
                 <h2 id="social-popup-title" class="social-popup-message"></h2>
                 <div class="connect-social-links social-popup-actions">
@@ -114,24 +114,23 @@
             closed = true;
             clearInterval(intervalId);
             clearTimeout(timeoutId);
-            document.removeEventListener('keydown', blockEscape, true);
+            document.removeEventListener('keydown', handleEscape);
             overlay.classList.add('closing');
             setTimeout(() => {
                 overlay.remove();
             }, 220);
         }
 
-        function blockEscape(e) {
-            if (e.key === 'Escape' && remaining > 0) {
-                e.preventDefault();
-                e.stopPropagation();
+        function handleEscape(e) {
+            if (e.key === 'Escape') {
+                closePopup();
             }
         }
 
-        // Prevent closing via Escape, close button, or backdrop click during the 10s timer
-        document.addEventListener('keydown', blockEscape, true);
-        closeBtn.addEventListener('click', () => {
-            if (remaining <= 0) {
+        document.addEventListener('keydown', handleEscape);
+        closeBtn.addEventListener('click', closePopup);
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) {
                 closePopup();
             }
         });
